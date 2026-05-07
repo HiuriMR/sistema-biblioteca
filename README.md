@@ -137,6 +137,19 @@ Ele pode ser expandido com novas entidades (DVDs, periódicos), regras de negóc
 
 ---
 
+## 🔮 Próximas Atualizações
+
+Este projeto ainda está em evolução. As próximas etapas planejadas incluem:
+
+- Implementação de uma **API REST** para expor os recursos da biblioteca.
+- Migração para uma **arquitetura de microserviços**, separando Usuários, Catálogo, Empréstimos e Notificações.
+- Uso de **Docker** para empacotar os serviços e **Kubernetes** para orquestração e escalabilidade.
+- Integração com **RabbitMQ** para mensageria assíncrona, permitindo notificações distribuídas (Observer).
+- Documentação dos endpoints com **Swagger/OpenAPI**.
+
+> Essas atualizações serão adicionadas futuramente, mantendo o repositório como um laboratório de aprendizado em Java, POO e padrões de projeto.
+
+
 ## 📄 Licença
 
 Este projeto está sob a licença MIT. Sinta-se livre para usar, modificar e compartilhar.
