@@ -35,48 +35,8 @@ src/
 
 ## 🧩 Diagrama UML (simplificado)
 
-```text
-                +------------------+
-                |   Usuario (abs)  |
-                +------------------+
-                | - nome           |
-                | - estrategia     |
-                +------------------+
-                | + getNome()      |
-                | + getLimite()    |
-                | + atualizar()    |
-                +------------------+
-                   ^       ^       ^
-                   |       |       |
-        +----------+       |       +-----------+
-        |                  |                   |
-+---------------+   +---------------+   +---------------+
-|    Aluno      |   |  Professor    |   |   UsuarioVIP  |
-+---------------+   +---------------+   +---------------+
-| EstrategiaAluno|  | EstrategiaProf|   | EstrategiaVIP |
-+---------------+   +---------------+   +---------------+
+![Diagrama UML - Sistema de Biblioteca](https://github.com/HiuriMR/portifolio-imagens/blob/main/uml_sistema-biblioteca.png)
 
-+------------------+        +------------------+
-|   Emprestavel    |<-------|      Livro       |
-+------------------+        +------------------+
-| + emprestar()    |        | - titulo         |
-| + devolver()     |        | - autor          |
-| + isDisponivel() |        | - disponivel     |
-+------------------+        +------------------+
-                           implements Sujeito
-                           notifica Observador
-
-+------------------+
-|   Biblioteca     |
-+------------------+
-| - itens          |
-| - usuarios       |
-+------------------+
-| + adicionarItem()|
-| + registrarUser()|
-| + emprestarItem()|
-+------------------+
-```
 ---
 
 ## 🛠️ Como rodar
